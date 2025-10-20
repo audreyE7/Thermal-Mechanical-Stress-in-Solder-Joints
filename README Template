@@ -1,0 +1,23 @@
+# Thermal–Mechanical Stress in BGA Package
+This study models solder joint fatigue under −40 °C → 125 °C thermal cycling.
+
+### Objectives
+- Quantify plastic strain and fatigue life per solder ball.
+- Compare eutectic SnPb vs SAC305 behavior.
+- Automate stress extraction using PyAnsys scripting.
+
+### Model Setup
+| Parameter | Value | Units |
+|------------|--------|-------|
+| Die size | 10 × 10 | mm |
+| Solder ball diameter | 0.5 | mm |
+| Substrate thickness | 0.8 | mm |
+| Cycle range | −40 → 125 | °C |
+
+### Key Results
+- **Max von Mises stress:** 142 MPa at the outer corner joint.  
+- **Equivalent plastic strain:** 0.0078 per cycle → ~2,500 cycles to failure (Coffin–Manson).  
+- Temperature-dependent CTE mismatch confirmed via 2-D cross-section stress profile.
+
+### Tools
+ANSYS Workbench 2024 R2 • PyAnsys API • optiSLang for DoE automation
